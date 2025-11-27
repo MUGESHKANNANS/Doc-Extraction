@@ -1,0 +1,5 @@
+{
+  "name": "DocuExtract AI",
+  "description": "Intelligent document parser that converts messy images of text into structured data ready for Google Sheets using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
